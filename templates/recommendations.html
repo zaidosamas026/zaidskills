@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>
+        Recommendations | SkillCourse
+    </title>
+
+    <link
+        rel="stylesheet"
+        href="/static/style.css"
+    >
+
+    <link
+        rel="stylesheet"
+        href="/static/courses.css"
+    >
+
+</head>
+
+
+<body>
+
+
+<!-- =========================
+     NAVBAR
+========================= -->
+<header class="main-header">
+
+    <a href="/courses" class="logo">
+        SkillCourse
+    </a>
+
+    <button
+        class="menu-toggle"
+        id="menu-toggle"
+        type="button"
+        aria-label="Open menu"
+    >
+        ☰
+    </button>
+
+    <nav id="main-nav">
+
+        <a href="/courses">
+            Courses
+        </a>
+
+        <a
+            href="/recommendations"
+            class="active"
+        >
+            Recommendations
+        </a>
+
+        <a href="/saved-courses">
+            Saved Courses
+        </a>
+
+        <div class="user-menu">
+
+            <button
+                class="user-menu-button"
+                type="button"
+                aria-label="User menu"
+            >
+                Z
+            </button>
+
+            <div class="user-dropdown">
+
+                <a href="/profile">
+                    My Profile
+                </a>
+
+                <button
+                    id="logout-button"
+                    type="button"
+                >
+                    Logout
+                </button>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+</header>
+
+
+
+<!-- =========================
+     MAIN
+========================= -->
+
+<main>
+
+
+    <!-- =========================
+         HERO
+    ========================= -->
+
+    <section class="hero-section">
+
+        <p class="eyebrow">
+            Personalized Learning
+        </p>
+
+        <h1>
+            Courses recommended for you.
+        </h1>
+
+        <p>
+            Your recommendations are generated
+            based on your skills and course similarity.
+        </p>
+
+    </section>
+
+
+
+    <!-- =========================
+         RECOMMENDATIONS
+    ========================= -->
+
+    <section>
+
+        <div class="section-heading">
+
+            <div>
+
+                <p class="eyebrow">
+                    Based On Your Skills
+                </p>
+
+                <h2>
+                    Top Recommendations
+                </h2>
+
+            </div>
+
+
+            <button
+                class="primary-button"
+                id="refresh-recommendations"
+                type="button"
+            >
+                Refresh Recommendations
+            </button>
+
+        </div>
+
+
+
+        <!--
+            ما بنحط كورسات يدويًا هون.
+
+            recommendations.js رح يعمل:
+            POST /api/recommend
+
+            وبعدها يحط التوصيات
+            داخل هذا الـ div.
+        -->
+
+        <div
+            id="recommendations-container"
+            class="courses-grid"
+        >
+
+            <div class="loading-box">
+
+                <div class="spinner"></div>
+
+                <p>
+                    Finding the best courses for you...
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+</main>
+
+
+
+<!-- =========================
+     FOOTER
+========================= -->
+
+<footer>
+
+    <p>
+        &copy; 2026 SkillCourse
+    </p>
+
+</footer>
+
+
+
+<!-- =========================
+     JAVASCRIPT
+========================= -->
+
+<script src="/static/api.js"></script>
+
+<script src="/static/main.js"></script>
+
+<script src="/static/recommendations.js"></script>
+
+<script src="/static/api.js"></script>
+<script src="/static/main.js"></script>
+<script src="/static/recommendations.js"></script>
+</body>
+
+</html>

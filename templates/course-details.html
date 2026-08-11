@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Course Details | SkillCourse</title>
+
+    <link rel="stylesheet" href="/static/style.css">
+    <link rel="stylesheet" href="/static/courses.css">
+</head>
+
+<body>
+
+<header class="main-header">
+
+    <a href="/courses" class="logo">
+        SkillCourse
+    </a>
+
+    <button
+        class="menu-toggle"
+        id="menu-toggle"
+        type="button"
+        aria-label="Open menu"
+    >
+        ☰
+    </button>
+
+    <nav id="main-nav">
+
+        <a
+            href="/courses"
+            class="active"
+        >
+            Courses
+        </a>
+
+        <a href="/recommendations">
+            Recommendations
+        </a>
+
+        <a href="/saved-courses">
+            Saved Courses
+        </a>
+
+        <div class="user-menu">
+
+            <button
+                class="user-menu-button"
+                type="button"
+                aria-label="User menu"
+            >
+                Z
+            </button>
+
+            <div class="user-dropdown">
+
+                <a href="/profile">
+                    My Profile
+                </a>
+
+                <button
+                    id="logout-button"
+                    type="button"
+                >
+                    Logout
+                </button>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+</header>
+
+
+<main>
+
+    <section class="course-details">
+
+        <article>
+
+            <a href="/courses">
+                ← Back to Courses
+            </a>
+
+            <p class="eyebrow">
+                Course Details
+            </p>
+
+            <h1>
+                Python Fundamentals
+            </h1>
+
+            <p id="course-description">
+                Learn Python programming from the
+                beginning and build a strong foundation
+                in programming concepts.
+            </p>
+
+
+            <section class="course-information">
+
+                <article>
+
+                    <h3>
+                        Instructor
+                    </h3>
+
+                    <p>
+                        John Smith
+                    </p>
+
+                </article>
+
+                <article>
+
+                    <h3>
+                        Level
+                    </h3>
+
+                    <p>
+                        Beginner
+                    </p>
+
+                </article>
+
+            </section>
+
+
+            <section>
+
+                <h2>
+                    Skill Requirements
+                </h2>
+
+                <div class="skill-tags">
+
+                    <span class="skill-tag">
+                        Computer Basics
+                    </span>
+
+                    <span class="skill-tag">
+                        Problem Solving
+                    </span>
+
+                </div>
+
+            </section>
+
+
+            <section>
+
+                <h2>
+                    Instructor Information
+                </h2>
+
+                <div class="instructor-card">
+
+                    <div class="instructor-avatar">
+                        JS
+                    </div>
+
+                    <div>
+
+                        <h3>
+                            John Smith
+                        </h3>
+
+                        <p>
+                            Software Developer and
+                            Python Instructor.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <button
+                id="enroll-button"
+                type="button"
+            >
+                Enroll Now
+            </button>
+
+        </article>
+
+    </section>
+
+
+    <section>
+
+        <div class="section-heading">
+
+            <div>
+
+                <p class="eyebrow">
+                    You May Also Like
+                </p>
+
+                <h2>
+                    Related Courses
+                </h2>
+
+            </div>
+
+        </div>
+
+
+        <div class="courses-grid">
+
+            <article class="course-card">
+
+                <span class="course-level">
+                    Intermediate
+                </span>
+
+                <h3>
+                    Flask Development
+                </h3>
+
+                <p>
+                    Build web applications using
+                    Python and Flask.
+                </p>
+
+                <a href="/courses/5">
+                    View Course
+                </a>
+
+            </article>
+
+            <article class="course-card">
+
+                <span class="course-level">
+                    Advanced
+                </span>
+
+                <h3>
+                    Advanced Python
+                </h3>
+
+                <p>
+                    Continue your Python learning
+                    with advanced concepts.
+                </p>
+
+                <a href="/courses/4">
+                    View Course
+                </a>
+
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <section>
+
+        <div class="section-heading">
+
+            <div>
+
+                <p class="eyebrow">
+                    Recommendation
+                </p>
+
+                <h2>
+                    Why This Course Fits You
+                </h2>
+
+            </div>
+
+        </div>
+
+        <div class="recommendation-reason">
+            Recommended because it matches your
+            beginner Python skill and programming goals.
+        </div>
+
+    </section>
+
+</main>
+
+
+<footer>
+    <p>
+        &copy; 2026 SkillCourse
+    </p>
+</footer>
+
+<script src="/static/main.js"></script>
+
+</body>
+<header class="main-header">
+
+
+</header>
+<script src="/static/main.js"></script>
+<script src="/static/api.js"></script>
+<script src="/static/main.js"></script>
+<script src="/static/courses.js"></script>
+</html>

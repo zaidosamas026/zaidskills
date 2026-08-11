@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Courses | SkillCourse</title>
+
+    <link
+        rel="stylesheet"
+        href="/static/style.css"
+    >
+
+    <link
+        rel="stylesheet"
+        href="/static/courses.css"
+    >
+</head>
+
+<body>
+
+
+<!-- =========================
+     NAVBAR
+========================= -->
+
+<header class="main-header">
+
+    <a
+        href="/courses"
+        class="logo"
+    >
+        SkillCourse
+    </a>
+
+    <button
+        class="menu-toggle"
+        id="menu-toggle"
+        type="button"
+        aria-label="Open menu"
+    >
+        ☰
+    </button>
+
+    <nav id="main-nav">
+
+        <a
+            href="/courses"
+            class="active"
+        >
+            Courses
+        </a>
+
+        <a href="/recommendations">
+            Recommendations
+        </a>
+
+        <a href="/saved-courses">
+            Saved Courses
+        </a>
+
+        <div class="user-menu">
+
+            <button
+                class="user-menu-button"
+                type="button"
+                aria-label="User menu"
+            >
+                Z
+            </button>
+
+            <div class="user-dropdown">
+
+                <a href="/profile">
+                    My Profile
+                </a>
+
+                <button
+                    id="logout-button"
+                    type="button"
+                >
+                    Logout
+                </button>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+</header>
+
+
+<!-- =========================
+     MAIN
+========================= -->
+
+<main>
+
+
+    <!-- =========================
+         HERO
+    ========================= -->
+
+    <section class="hero-section">
+
+        <p class="eyebrow">
+            Explore Courses
+        </p>
+
+        <h1>
+            Find the right course
+            for your skills.
+        </h1>
+
+        <p>
+            Search and discover courses that
+            match your skills, experience,
+            and learning goals.
+        </p>
+
+    </section>
+
+
+    <!-- =========================
+         SEARCH + SKILL FILTER
+    ========================= -->
+
+    <section class="course-search">
+
+        <form
+            id="course-search-form"
+            onsubmit="return false;"
+        >
+
+            <input
+                type="search"
+                id="search"
+                name="q"
+                placeholder="Search courses..."
+                autocomplete="off"
+            >
+
+            <select
+                id="skill-filter"
+                name="skill"
+            >
+                <option value="">
+                    All Skills
+                </option>
+            </select>
+
+        </form>
+
+    </section>
+
+
+    <!-- =========================
+         COURSES
+    ========================= -->
+
+    <section>
+
+        <div class="section-heading">
+
+            <div>
+
+                <p class="eyebrow">
+                    Browse
+                </p>
+
+                <h2>
+                    Available Courses
+                </h2>
+
+            </div>
+
+        </div>
+
+
+        <div
+            id="courses-container"
+            class="courses-grid"
+        >
+
+            <div class="loading-box">
+
+                <div class="spinner"></div>
+
+                <p>
+                    Loading courses...
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div
+            class="pagination"
+            id="pagination"
+        >
+        </div>
+
+    </section>
+
+</main>
+
+
+<!-- =========================
+     FOOTER
+========================= -->
+
+<footer>
+
+    <p>
+        &copy; 2026 SkillCourse
+    </p>
+
+</footer>
+
+
+<!-- =========================
+     JAVASCRIPT
+========================= -->
+
+<script src="/static/api.js"></script>
+<script src="/static/main.js"></script>
+<script src="/static/courses.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>
+        Profile | SkillCourse
+    </title>
+
+    <link
+        rel="stylesheet"
+        href="/static/style.css"
+    >
+
+</head>
+
+
+<body>
+
+
+<<header class="main-header">
+
+    <a href="/courses" class="logo">
+        SkillCourse
+    </a>
+
+    <button
+        class="menu-toggle"
+        id="menu-toggle"
+        type="button"
+        aria-label="Open menu"
+    >
+        ☰
+    </button>
+
+    <nav id="main-nav">
+
+        <a href="/courses">
+            Courses
+        </a>
+
+        <a href="/recommendations">
+            Recommendations
+        </a>
+
+        <a href="/saved-courses">
+            Saved Courses
+        </a>
+
+        <div class="user-menu">
+
+            <button
+                class="user-menu-button"
+                type="button"
+                aria-label="User menu"
+            >
+                Z
+            </button>
+
+            <div class="user-dropdown">
+
+                <a
+                    href="/profile"
+                    class="active"
+                >
+                    My Profile
+                </a>
+
+                <button
+                    id="logout-button"
+                    type="button"
+                >
+                    Logout
+                </button>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+</header>
+
+
+
+<main>
+
+    <section class="profile">
+
+
+        <!-- =========================
+             PROFILE HEADER
+        ========================= -->
+
+        <div class="section-heading">
+
+            <div>
+
+                <p class="eyebrow">
+                    My Account
+                </p>
+
+                <h1>
+                    Profile
+                </h1>
+
+            </div>
+
+
+            <button
+                id="edit-profile-button"
+                type="button"
+            >
+                Edit Profile
+            </button>
+
+        </div>
+
+
+
+        <!-- =========================
+             STATISTICS
+        ========================= -->
+
+        <section class="stats-grid">
+
+
+            <article class="stat-card">
+
+                <span>
+                    Member Since
+                </span>
+
+                <strong id="member-since">
+                    -
+                </strong>
+
+            </article>
+
+
+            <article class="stat-card">
+
+                <span>
+                    Recommendations Viewed
+                </span>
+
+                <strong id="recommendations-viewed">
+                    0
+                </strong>
+
+            </article>
+
+
+            <article class="stat-card">
+
+                <span>
+                    Saved Courses
+                </span>
+
+                <strong id="saved-courses-count">
+                    0
+                </strong>
+
+            </article>
+
+
+        </section>
+
+
+
+        <!-- =========================
+             USER INFORMATION
+        ========================= -->
+
+        <article class="user-info">
+
+            <h2>
+                Personal Information
+            </h2>
+
+
+            <div class="profile-grid">
+
+
+                <div>
+
+                    <span>
+                        Username
+                    </span>
+
+                    <strong id="profile-username">
+                        Loading...
+                    </strong>
+
+                </div>
+
+
+                <div>
+
+                    <span>
+                        Email
+                    </span>
+
+                    <strong id="profile-email">
+                        Loading...
+                    </strong>
+
+                </div>
+
+
+                <div>
+
+                    <span>
+                        Phone
+                    </span>
+
+                    <strong id="profile-phone">
+                        Loading...
+                    </strong>
+
+                </div>
+
+
+                <div>
+
+                    <span>
+                        Age
+                    </span>
+
+                    <strong id="profile-age">
+                        Loading...
+                    </strong>
+
+                </div>
+
+
+                <div>
+
+                    <span>
+                        Major
+                    </span>
+
+                    <strong id="profile-major">
+                        Loading...
+                    </strong>
+
+                </div>
+
+
+            </div>
+
+        </article>
+
+
+
+        <!-- =========================
+             SKILLS
+        ========================= -->
+
+        <section class="skills">
+
+
+            <div class="section-heading">
+
+                <div>
+
+                    <h2>
+                        My Skills
+                    </h2>
+
+                    <p>
+                        Your skills and proficiency
+                        levels.
+                    </p>
+
+                </div>
+
+
+                <button
+                    class="primary-button"
+                    id="add-skill-button"
+                    type="button"
+                >
+                    + Add Skill
+                </button>
+
+            </div>
+
+
+
+            <div id="profile-skills">
+
+                <div class="loading-box">
+
+                    <div class="spinner"></div>
+
+                    <p>
+                        Loading skills...
+                    </p>
+
+                </div>
+
+            </div>
+
+
+        </section>
+
+
+
+        <!-- =========================
+             CHANGE PASSWORD
+        ========================= -->
+
+        <section class="user-info">
+
+            <h2>
+                Change Password
+            </h2>
+
+
+            <form id="change-password-form">
+
+
+                <input
+                    type="password"
+                    id="current-password"
+                    placeholder="Current password"
+                >
+
+
+                <input
+                    type="password"
+                    id="new-password"
+                    placeholder="New password"
+                >
+
+
+                <input
+                    type="password"
+                    id="confirm-password"
+                    placeholder="Confirm new password"
+                >
+
+
+                <button
+                    class="primary-button"
+                    type="submit"
+                >
+                    Change Password
+                </button>
+
+
+            </form>
+
+        </section>
+
+
+    </section>
+
+</main>
+
+
+
+<footer>
+
+    <p>
+        &copy; 2026 SkillCourse
+    </p>
+
+</footer>
+
+
+
+<!-- =========================
+     JAVASCRIPT
+========================= -->
+
+<script src="/static/api.js"></script>
+
+<script src="/static/main.js"></script>
+
+<script src="/static/profile.js"></script>
+
+<script src="/static/api.js"></script>
+<script src="/static/main.js"></script>
+<script src="/static/profile.js"></script>
+</body>
+
+</html>

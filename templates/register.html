@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Register | SkillCourse</title>
+
+    <link
+        rel="stylesheet"
+        href="/static/auth.css"
+    >
+</head>
+
+<body>
+
+<header>
+    <h1>SkillCourse</h1>
+</header>
+
+
+<main>
+
+    <section class="auth-container">
+
+        <h2>Create Account</h2>
+
+        <p>
+            Create your profile and discover courses
+            that match your skills.
+        </p>
+
+        <div id="message"></div>
+
+
+        <form id="register-form">
+<!-- FIRST NAME -->
+
+<label for="first-name">
+    First Name
+</label>
+
+<input
+    type="text"
+    id="first-name"
+    name="first_name"
+    placeholder="Enter first name"
+    minlength="2"
+    maxlength="100"
+    required
+>
+
+
+<!-- LAST NAME -->
+
+<label for="last-name">
+    Last Name
+</label>
+
+<input
+    type="text"
+    id="last-name"
+    name="last_name"
+    placeholder="Enter last name"
+    minlength="2"
+    maxlength="100"
+    required
+>
+
+            <!-- USERNAME -->
+
+            <label for="username">
+                Username
+            </label>
+
+            <input
+                type="text"
+                id="username"
+                name="username"
+                placeholder="Enter username"
+                minlength="3"
+                required
+            >
+
+
+            <!-- EMAIL -->
+
+            <label for="email">
+                Email
+            </label>
+
+            <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="example@gmail.com"
+                pattern="[a-zA-Z0-9._%+\-]+@[a-zA-Z0-9.\-]+\.[a-zA-Z]{2,}"
+                title="Please enter a valid email address."
+                required
+            >
+
+
+            <!-- PASSWORD -->
+
+            <label for="password">
+                Password
+            </label>
+
+            <div class="password-wrapper">
+
+                <input
+                    type="password"
+                    id="password"
+                    name="password"
+                    placeholder="Create password"
+                    minlength="8"
+                    pattern="(?=.*[a-z])(?=.*[A-Z])(?=.*[0-9])(?=.*[^A-Za-z0-9]).{8,}"
+                    title="Password must contain uppercase, lowercase, number and symbol."
+                    required
+                >
+
+                <button
+                    type="button"
+                    id="password-toggle"
+                    class="password-toggle"
+                    aria-label="Show password"
+                >
+                    👁
+                </button>
+
+            </div>
+
+            <small class="password-hint">
+                Minimum 8 characters with uppercase,
+                lowercase, number and symbol.
+            </small>
+
+
+            <!-- PHONE -->
+
+            <label for="phone">
+                Phone
+            </label>
+
+            <div class="phone-field">
+
+                <div class="country-select">
+
+                    <button
+                        type="button"
+                        id="country-button"
+                        class="country-button"
+                    >
+
+                        <span id="selected-flag">
+                            🇯🇴
+                        </span>
+
+                        <span id="selected-code">
+                            +962
+                        </span>
+
+                        <span class="country-arrow">
+                            ▼
+                        </span>
+
+                    </button>
+
+
+                    <div
+                        id="country-dropdown"
+                        class="country-dropdown"
+                    >
+
+                        <input
+                            type="search"
+                            id="country-search"
+                            placeholder="Search country or code..."
+                            autocomplete="off"
+                        >
+
+                        <div id="country-list"></div>
+
+                    </div>
+
+                </div>
+
+
+                <input
+                    type="tel"
+                    id="phone"
+                    name="phone"
+                    placeholder="791234567"
+                    inputmode="numeric"
+                    autocomplete="tel-national"
+                    required
+                >
+
+            </div>
+
+
+            <small
+                id="phone-hint"
+                class="password-hint"
+            >
+                Jordan phone number: 9 digits
+            </small>
+
+
+            <!-- AGE -->
+
+            <label for="age">
+                Age
+            </label>
+
+            <input
+                type="number"
+                id="age"
+                name="age"
+                placeholder="Enter age"
+                min="12"
+                max="70"
+                required
+            >
+
+
+            <!-- MAJOR -->
+
+            <label for="major">
+                Major
+            </label>
+
+            <select
+                id="major"
+                name="major"
+                required
+            >
+
+                <option
+                    value=""
+                    selected
+                    disabled
+                >
+                    Select your major
+                </option>
+
+                <option value="Computer Science">
+                    Computer Science
+                </option>
+
+                <option value="Software Engineering">
+                    Software Engineering
+                </option>
+
+                <option value="Cybersecurity">
+                    Cybersecurity
+                </option>
+
+                <option value="Artificial Intelligence">
+                    Artificial Intelligence
+                </option>
+
+                <option value="Data Science">
+                    Data Science
+                </option>
+
+                <option value="Information Technology">
+                    Information Technology
+                </option>
+
+                <option value="Computer Engineering">
+                    Computer Engineering
+                </option>
+
+                <option value="Information Systems">
+                    Information Systems
+                </option>
+
+                <option value="Business Information Technology">
+                    Business Information Technology
+                </option>
+
+                <option value="Other">
+                    Other
+                </option>
+
+            </select>
+
+
+            <!-- OTHER MAJOR -->
+
+            <div
+                id="other-major-wrapper"
+                class="other-major-wrapper"
+            >
+
+                <label for="other-major">
+                    Your Major
+                </label>
+
+                <input
+                    type="text"
+                    id="other-major"
+                    placeholder="Enter your major"
+                    autocomplete="off"
+                >
+
+            </div>
+
+
+            <!-- SKILLS -->
+
+            <fieldset>
+
+                <legend>
+                    Your Skills
+                </legend>
+
+
+                <div class="skill-option">
+
+                    <label>
+                        <input
+                            type="checkbox"
+                            name="skills"
+                            value="Python"
+                        >
+                        Python
+                    </label>
+
+                    <select data-skill="Python">
+
+                        <option value="beginner">
+                            Beginner
+                        </option>
+
+                        <option value="intermediate">
+                            Intermediate
+                        </option>
+
+                        <option value="advanced">
+                            Advanced
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="skill-option">
+
+                    <label>
+                        <input
+                            type="checkbox"
+                            name="skills"
+                            value="JavaScript"
+                        >
+                        JavaScript
+                    </label>
+
+                    <select data-skill="JavaScript">
+
+                        <option value="beginner">
+                            Beginner
+                        </option>
+
+                        <option value="intermediate">
+                            Intermediate
+                        </option>
+
+                        <option value="advanced">
+                            Advanced
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="skill-option">
+
+                    <label>
+                        <input
+                            type="checkbox"
+                            name="skills"
+                            value="Java"
+                        >
+                        Java
+                    </label>
+
+                    <select data-skill="Java">
+
+                        <option value="beginner">
+                            Beginner
+                        </option>
+
+                        <option value="intermediate">
+                            Intermediate
+                        </option>
+
+                        <option value="advanced">
+                            Advanced
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="skill-option">
+
+                    <label>
+                        <input
+                            type="checkbox"
+                            name="skills"
+                            value="SQL"
+                        >
+                        SQL
+                    </label>
+
+                    <select data-skill="SQL">
+
+                        <option value="beginner">
+                            Beginner
+                        </option>
+
+                        <option value="intermediate">
+                            Intermediate
+                        </option>
+
+                        <option value="advanced">
+                            Advanced
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="skill-option">
+
+                    <label>
+                        <input
+                            type="checkbox"
+                            name="skills"
+                            value="HTML"
+                        >
+                        HTML
+                    </label>
+
+                    <select data-skill="HTML">
+
+                        <option value="beginner">
+                            Beginner
+                        </option>
+
+                        <option value="intermediate">
+                            Intermediate
+                        </option>
+
+                        <option value="advanced">
+                            Advanced
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="skill-option">
+
+                    <label>
+                        <input
+                            type="checkbox"
+                            name="skills"
+                            value="CSS"
+                        >
+                        CSS
+                    </label>
+
+                    <select data-skill="CSS">
+
+                        <option value="beginner">
+                            Beginner
+                        </option>
+
+                        <option value="intermediate">
+                            Intermediate
+                        </option>
+
+                        <option value="advanced">
+                            Advanced
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="skill-option">
+
+                    <label>
+                        <input
+                            type="checkbox"
+                            name="skills"
+                            value="Flask"
+                        >
+                        Flask
+                    </label>
+
+                    <select data-skill="Flask">
+
+                        <option value="beginner">
+                            Beginner
+                        </option>
+
+                        <option value="intermediate">
+                            Intermediate
+                        </option>
+
+                        <option value="advanced">
+                            Advanced
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="skill-option">
+
+                    <label>
+                        <input
+                            type="checkbox"
+                            name="skills"
+                            value="Data Analysis"
+                        >
+                        Data Analysis
+                    </label>
+
+                    <select data-skill="Data Analysis">
+
+                        <option value="beginner">
+                            Beginner
+                        </option>
+
+                        <option value="intermediate">
+                            Intermediate
+                        </option>
+
+                        <option value="advanced">
+                            Advanced
+                        </option>
+
+                    </select>
+
+                </div>
+
+            </fieldset>
+
+
+            <!-- SUBMIT -->
+
+            <button
+                type="submit"
+                class="submit-button"
+            >
+                Create Account
+            </button>
+
+        </form>
+
+
+        <p class="auth-switch">
+
+            Already have an account?
+
+            <a href="/login">
+                Login
+            </a>
+
+        </p>
+
+    </section>
+
+</main>
+
+
+<footer>
+    <p>&copy; 2026 SkillCourse</p>
+</footer>
+
+
+<script src="/static/api.js"></script>
+<script src="/static/auth.js"></script>
+
+</body>
+</html>

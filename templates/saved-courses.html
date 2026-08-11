@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>
+        Saved Courses | SkillCourse
+    </title>
+
+    <link
+        rel="stylesheet"
+        href="/static/style.css"
+    >
+
+    <link
+        rel="stylesheet"
+        href="/static/courses.css"
+    >
+
+</head>
+
+
+<body>
+
+
+<!-- =====================================
+     NAVBAR
+===================================== -->
+
+<header class="main-header">
+
+    <a
+        href="/courses"
+        class="logo"
+    >
+        SkillCourse
+    </a>
+
+
+    <button
+        class="menu-toggle"
+        id="menu-toggle"
+        type="button"
+        aria-label="Open menu"
+    >
+        ☰
+    </button>
+
+
+    <nav id="main-nav">
+
+        <a href="/courses">
+            Courses
+        </a>
+
+        <a href="/recommendations">
+            Recommendations
+        </a>
+
+        <a
+            href="/saved-courses"
+            class="active"
+        >
+            Saved Courses
+        </a>
+
+
+        <!-- USER MENU -->
+
+        <div class="user-menu">
+
+            <button
+                class="user-menu-button"
+                type="button"
+                aria-label="User menu"
+            >
+                Z
+            </button>
+
+
+            <div class="user-dropdown">
+
+                <a href="/profile">
+                    My Profile
+                </a>
+
+                <button
+                    id="logout-button"
+                    type="button"
+                >
+                    Logout
+                </button>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+</header>
+
+
+
+<!-- =====================================
+     MAIN
+===================================== -->
+
+<main>
+
+
+    <!-- HERO -->
+
+    <section class="hero-section">
+
+        <p class="eyebrow">
+            Your Library
+        </p>
+
+        <h1>
+            Saved Courses
+        </h1>
+
+        <p>
+            All courses you saved are available here.
+        </p>
+
+    </section>
+
+
+
+    <!-- SAVED COURSES -->
+
+    <section>
+
+        <div class="section-heading">
+
+            <div>
+
+                <p class="eyebrow">
+                    Saved
+                </p>
+
+                <h2>
+                    Your Saved Courses
+                </h2>
+
+            </div>
+
+
+            <p id="saved-count">
+                0 courses
+            </p>
+
+        </div>
+
+
+
+        <!-- COURSES CONTAINER -->
+
+        <div
+            id="saved-courses-container"
+            class="courses-grid"
+        >
+
+            <div class="loading-box">
+
+                <div class="spinner"></div>
+
+                <p>
+                    Loading saved courses...
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+</main>
+
+
+
+<!-- =====================================
+     FOOTER
+===================================== -->
+
+<footer>
+
+    <p>
+        &copy; 2026 SkillCourse
+    </p>
+
+</footer>
+
+
+
+<!-- =====================================
+     JAVASCRIPT
+===================================== -->
+
+<script src="/static/api.js"></script>
+
+<script src="/static/main.js"></script>
+
+<script src="/static/saved-courses.js"></script>
+
+
+</body>
+
+</html>
